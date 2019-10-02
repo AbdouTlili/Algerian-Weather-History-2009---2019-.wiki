@@ -35,10 +35,13 @@ it contains :
 
        P.S : you may find combined directions like : "ouest-nord-ouest" which means that the wind direction is "west to northwest" 
   * Ff : the wind force, integers starts from 0 ( no wind ) represents the wins speed ( km/h)
-  * N : 
+  * N : This is a percentage that shows the Density of the Cloud in the sky, for example: 20-30%,
+50% or no cloud if the sky is totally clear 0%. And to simplify the management of these different
+rates, they are treated as doubles between 0.0 (if there is no cloud) and 10.0 (if the sky is
+totally covered by the cloud), and for that we code them as follows:
 
 |initial percentage  | 	DB coding |
-  | --- | --- |
+ | --- | --- |
 |no clouds |	0.0|
 |10% or less, but not 0% |	0.5|
 |10% 	|1.0|
@@ -46,11 +49,26 @@ it contains :
 |20%	|2|
 |.	|.|
 |.	|.|
-|70–80%	|7.5|
-|80%	|8.0|
-|80–90%|	8.5|
 |90%	|9.0|
 |90 or more, but not 100%|	9.5|
 |100%	|10.0|
+
+  * H (the clouds height):  The initial data of this meteorological variable are given as strings for example: 2500 or more, or no clouds, 1500-2000 which represent the height of the cloud on the earth's surface, whereas it is easier to manage them as integers, hence our coding:
+
+|initial value  |DB coding|
+ | --- | --- |
+|100-300 	|0|
+|300-600	|1|
+|600-1000	|2|
+|1000-1500	|3|
+|1500-2000	|4|
+|2000-2500	|5|
+|2500 ou plus, ou pas de nuages.	|6|
+
+  * Tn : the minimum temperature in the day.
+  * Tx : the maximum temperature in the day.
+  * h : the percentage of the humidity.
+  * Tn : the precipitation quantity in Millimeter. 
+
 
   
