@@ -17,6 +17,8 @@ it contains :
      8. the cloud height 
      9. the recorded precipitation (millimeter).
      10.the humidity (percentage)
-    
+
+## Meteorological parameters encode :
+    ### fghjkl
 
 
