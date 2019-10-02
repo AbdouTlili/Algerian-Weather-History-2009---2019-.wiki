@@ -19,6 +19,38 @@ it contains :
      10.the humidity (percentage)
 
 ## Meteorological parameters encode :
-    ### fghjkl
 
+  * DT : date in the format  YYYY.MM.DD HH:MM <br>
+  * T : temperature in Celsius.<br>
+  * Po : the atmosphere pressure in Millibars.<br>
+  * DD : wind direction encoded <br>
 
+  | code  | Meaning |
+  | --- | --- |
+  |  clm-pas-vent | calm, no wind  |
+  | est | east |
+  | nord | nord |
+  | ouest | west |
+  | sud | south |
+
+       P.S : you may find combined directions like : "ouest-nord-ouest" which means that the wind direction is "west to northwest" 
+  * Ff : the wind force, integers starts from 0 ( no wind ) represents the wins speed ( km/h)
+  * N : 
+
+|initial percentage  | 	DB coding |
+  | --- | --- |
+|no clouds |	0.0|
+|10% or less, but not 0% |	0.5|
+|10% 	|1.0|
+|10–20%	|1.5|
+|20%	|2|
+|.	|.|
+|.	|.|
+|70–80%	|7.5|
+|80%	|8.0|
+|80–90%|	8.5|
+|90%	|9.0|
+|90 or more, but not 100%|	9.5|
+|100%	|10.0|
+
+  
